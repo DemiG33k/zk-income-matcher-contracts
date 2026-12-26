@@ -1,0 +1,36 @@
+{
+  "name": "zk-income-matcher-contracts",
+  "version": "0.1.0",
+  "description": "Public Mina Protocol zkApp smart contract for ZK rental income verification.",
+  "type": "module",
+  "main": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "import": "./build/index.js"
+    }
+  },
+  "files": [
+    "build/index.*",
+    "build/IncomeMatcher.*",
+    "README.md",
+    "LICENSE",
+    "scripts/print-vk.mjs"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test build/*.test.js",
+    "vk": "npm run build && node scripts/print-vk.mjs"
+  },
+  "dependencies": {
+    "o1js": "3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.14.0"
+  }
+}
