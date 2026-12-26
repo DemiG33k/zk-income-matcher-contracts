@@ -1,18 +1,20 @@
 # zk-income-matcher-contracts
 
-Public Mina Protocol zkApp smart contract for **zk-income-matcher**. This repository contains the verifiable zero-knowledge trust layer only; the Open Banking oracle server, relayer, billing, and frontend live in a separate private repository.
+Public Mina Protocol zkApp smart contract for **zk-income-matcher**. This repository contains the verifiable zero-knowledge trust layer only; the Open Banking oracle server, relayer, billing/credits store, Nginx/Docker deployment, and frontend live in the private `zk-income-matcher` repository.
 
-## Deployed Contract Details
+## Release & Contract Sync
 
-* **o1js version:** `3.1.0` (pinned exactly for reproducible verification keys)
-* **Network:** `devnet`
-* **zkApp address:** `B62qo5SyjoCp8x2v8ybKTX3JA2vApobW6Awnqq7oL4FFkpAQS8NAGWk`
-* **Oracle public key:** `B62qqzcSYsiHuZ2NaExDKGvDrUPTQNoawG4JzuQMzWkXMh6SLFV1uWa`
-* **Min oracle version:** `1`
-* **Deployed at:** `2026-12-22T20:01:55.118Z`
-* **Verification key hash:** `10889951424788390199519229884086319871716725793544279850391272091185877844075`
-* **GraphQL endpoint:** `https://mina-devnet-graphql.aurowallet.com/graphql`
-* **Archive endpoint:** `https://mina-devnet-archive.aurowallet.com/graphql`
+- **Tag:** `v0.1.0`
+- **o1js version:** `3.1.0` (pinned for reproducible verification keys)
+- **Network:** `devnet`
+- **zkApp address:** `B62qo5SyjoCp8x2v8ybKTX3JA2vApobW6Awnqq7oL4FFkpAQS8NAGWk`
+- **Oracle public key:** `B62qqzcSYsiHuZ2NaExDKGvDrUPTQNoawG4JzuQMzWkXMh6SLFV1uWa`
+- **Min oracle version:** `1`
+- **Verification key hash:** `10889951424788390199519229884086319871716725793544279850391272091185877844075`
+- **GraphQL endpoint:** `https://mina-devnet-graphql.aurowallet.com/graphql`
+- **Archive endpoint:** `https://mina-devnet-archive.aurowallet.com/graphql`
+
+Note: `build/` is gitignored here, and `o1js` version alignment matters when syncing `IncomeMatcher.ts` into the private app (avoiding duplicate nested `o1js` instances).
 
 ## What `verifyIncome` Proves
 
